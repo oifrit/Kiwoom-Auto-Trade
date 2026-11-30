@@ -5,18 +5,18 @@
       "key": "isa",
       "label": "ISA",
       "principal": 80000000,
-      "valuation": 55210849,
-      "rate": -30.98643875,
-      "dividend": 703204,
+      "valuation": 55750894,
+      "rate": -30.3113825,
+      "dividend": 703558,
       "rows": [
         {
           "stk_cd": "480040",
           "name": "에미반",
-          "qty": 1126,
+          "qty": 1127,
           "per_share": 324,
           "confirmed": true,
-          "total": 364824,
-          "prft_rt": -44.93
+          "total": 365148,
+          "prft_rt": -45.33
         },
         {
           "stk_cd": "486290",
@@ -25,16 +25,16 @@
           "per_share": 110,
           "confirmed": true,
           "total": 257730,
-          "prft_rt": -24.44
+          "prft_rt": -24.18
         },
         {
           "stk_cd": "458730",
           "name": "타미당",
-          "qty": 103,
+          "qty": 104,
           "per_share": 30,
           "confirmed": true,
-          "total": 3090,
-          "prft_rt": 3.29
+          "total": 3120,
+          "prft_rt": 2.95
         },
         {
           "stk_cd": "494300",
@@ -46,14 +46,14 @@
           "prft_rt": -16.86
         }
       ],
-      "orderable_cash": 11433079
+      "orderable_cash": 11797164
     },
     {
       "key": "pen",
       "label": "PEN",
       "principal": 28000000,
-      "valuation": 26736799,
-      "rate": -4.511432142857143,
+      "valuation": 26725054,
+      "rate": -4.5533785714285715,
       "dividend": 441410,
       "rows": [
         {
@@ -63,7 +63,7 @@
           "per_share": 30,
           "confirmed": true,
           "total": 7830,
-          "prft_rt": 5.47
+          "prft_rt": 5.15
         },
         {
           "stk_cd": "494300",
@@ -80,34 +80,34 @@
   ],
   "my": {
     "principal": 108000000,
-    "valuation": 81947648,
-    "rate": -24.122548148148148,
-    "dividend": 1144614
+    "valuation": 82475948,
+    "rate": -23.63338148148148,
+    "dividend": 1144968
   },
   "wife": {
     "my": {
       "principal": 25000000,
-      "valuation": 22991159,
-      "rate": -8.035364000000001,
-      "dividend": 377420
+      "valuation": 23032051,
+      "rate": -7.871796000000001,
+      "dividend": 377480
     },
     "accounts": [
       {
         "key": "isa",
         "label": "ISA",
         "principal": 7000000,
-        "valuation": 6840165,
-        "rate": -2.283357142857143,
-        "dividend": 111270,
+        "valuation": 6888212,
+        "rate": -1.5969714285714285,
+        "dividend": 111330,
         "rows": [
           {
             "stk_cd": "458730",
             "name": "타미당",
-            "qty": 69,
+            "qty": 71,
             "per_share": 30,
             "confirmed": true,
-            "total": 2070,
-            "prft_rt": 3.7292211997616453
+            "total": 2130,
+            "prft_rt": 3.3183546491531324
           },
           {
             "stk_cd": "494300",
@@ -121,14 +121,14 @@
         ],
         "ok": true,
         "error": null,
-        "orderable_cash": 57255
+        "orderable_cash": 78517
       },
       {
         "key": "pension",
         "label": "PEN",
         "principal": 18000000,
-        "valuation": 16150994,
-        "rate": -10.272255555555555,
+        "valuation": 16143839,
+        "rate": -10.312005555555556,
         "dividend": 266150,
         "rows": [
           {
@@ -138,7 +138,7 @@
             "per_share": 30,
             "confirmed": true,
             "total": 4770,
-            "prft_rt": 6.020605341585439
+            "prft_rt": 5.702331342894884
           },
           {
             "stk_cd": "494300",
@@ -156,5 +156,5 @@
       }
     ]
   },
-  "updated_at": "2026-11-30T08:00:18.580228"
+  "updated_at": "2026-11-30T15:35:06.359695"
 }
