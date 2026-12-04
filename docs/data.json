@@ -5,56 +5,56 @@
       "key": "isa",
       "label": "ISA",
       "principal": 80000000,
-      "valuation": 57237584,
-      "rate": -28.453020000000002,
-      "dividend": 704178,
+      "valuation": 56292414,
+      "rate": -29.634482499999997,
+      "dividend": 708372,
       "rows": [
         {
           "stk_cd": "480040",
           "name": "에미반",
-          "qty": 1127,
+          "qty": 1128,
           "per_share": 324,
           "confirmed": false,
-          "total": 365148,
-          "prft_rt": -43.27
+          "total": 365472,
+          "prft_rt": -43.94
         },
         {
           "stk_cd": "486290",
           "name": "타미닥",
-          "qty": 2344,
+          "qty": 2345,
           "per_share": 110,
           "confirmed": false,
-          "total": 257840,
-          "prft_rt": -23.67
+          "total": 257950,
+          "prft_rt": -24.93
         },
         {
           "stk_cd": "458730",
           "name": "타미당",
-          "qty": 121,
+          "qty": 125,
           "per_share": 30,
           "confirmed": false,
-          "total": 3630,
-          "prft_rt": 1.78
+          "total": 3750,
+          "prft_rt": 1.83
         },
         {
           "stk_cd": "494300",
           "name": "코미닥",
-          "qty": 554,
+          "qty": 580,
           "per_share": 140,
           "confirmed": false,
-          "total": 77560,
-          "prft_rt": -15.67
+          "total": 81200,
+          "prft_rt": -16.46
         }
       ],
-      "orderable_cash": 13107044
+      "orderable_cash": 12824399
     },
     {
       "key": "pen",
       "label": "PEN",
       "principal": 28000000,
-      "valuation": 27457629,
-      "rate": -1.9370392857142857,
-      "dividend": 441740,
+      "valuation": 27074604,
+      "rate": -3.3049857142857144,
+      "dividend": 444820,
       "rows": [
         {
           "stk_cd": "458730",
@@ -63,42 +63,42 @@
           "per_share": 30,
           "confirmed": false,
           "total": 8160,
-          "prft_rt": 4.06
+          "prft_rt": 4.16
         },
         {
           "stk_cd": "494300",
           "name": "코미닥",
-          "qty": 3097,
+          "qty": 3119,
           "per_share": 140,
           "confirmed": false,
-          "total": 433580,
-          "prft_rt": -13.46
+          "total": 436660,
+          "prft_rt": -14.81
         }
       ],
-      "orderable_cash": 281964
+      "orderable_cash": 120224
     }
   ],
   "my": {
     "principal": 108000000,
-    "valuation": 84695213,
-    "rate": -21.578506481481483,
-    "dividend": 1145918
+    "valuation": 83367018,
+    "rate": -22.808316666666666,
+    "dividend": 1153192
   },
   "wife": {
     "my": {
       "principal": 25000000,
-      "valuation": 23706635,
-      "rate": -5.1734599999999995,
-      "dividend": 377930
+      "valuation": 23379429,
+      "rate": -6.482284000000001,
+      "dividend": 381010
     },
     "accounts": [
       {
         "key": "isa",
         "label": "ISA",
         "principal": 7000000,
-        "valuation": 7121285,
-        "rate": 1.7326428571428572,
-        "dividend": 111570,
+        "valuation": 7024968,
+        "rate": 0.3566857142857143,
+        "dividend": 112830,
         "rows": [
           {
             "stk_cd": "458730",
@@ -107,29 +107,29 @@
             "per_share": 30,
             "confirmed": false,
             "total": 2370,
-            "prft_rt": 2.1666163660726934
+            "prft_rt": 2.2700587721132592
           },
           {
             "stk_cd": "494300",
             "name": "코미닥",
-            "qty": 780,
+            "qty": 789,
             "per_share": 140,
             "confirmed": false,
-            "total": 109200,
-            "prft_rt": -15.926884169909572
+            "total": 110460,
+            "prft_rt": -17.169022458554583
           }
         ],
         "ok": true,
         "error": null,
-        "orderable_cash": 120403
+        "orderable_cash": 54248
       },
       {
         "key": "pension",
         "label": "PEN",
         "principal": 18000000,
-        "valuation": 16585350,
-        "rate": -7.859166666666667,
-        "dividend": 266360,
+        "valuation": 16354461,
+        "rate": -9.141883333333334,
+        "dividend": 268180,
         "rows": [
           {
             "stk_cd": "458730",
@@ -138,23 +138,23 @@
             "per_share": 30,
             "confirmed": false,
             "total": 4980,
-            "prft_rt": 4.571964643791726
+            "prft_rt": 4.677842434521184
           },
           {
             "stk_cd": "494300",
             "name": "코미닥",
-            "qty": 1867,
+            "qty": 1880,
             "per_share": 140,
             "confirmed": false,
-            "total": 261380,
-            "prft_rt": -12.88472654119418
+            "total": 263200,
+            "prft_rt": -14.256471492814093
           }
         ],
         "ok": true,
         "error": null,
-        "orderable_cash": 170235
+        "orderable_cash": 74681
       }
     ]
   },
-  "updated_at": "2026-12-04T08:00:17.637582"
+  "updated_at": "2026-12-04T15:35:05.573378"
 }
