@@ -46,7 +46,7 @@
           "prft_rt": -16.46
         }
       ],
-      "orderable_cash": 12824399
+      "orderable_cash": 12824419
     },
     {
       "key": "pen",
@@ -75,7 +75,7 @@
           "prft_rt": -14.81
         }
       ],
-      "orderable_cash": 120224
+      "orderable_cash": 120244
     }
   ],
   "my": {
@@ -87,8 +87,8 @@
   "wife": {
     "my": {
       "principal": 25000000,
-      "valuation": 23379429,
-      "rate": -6.482284000000001,
+      "valuation": 23386933,
+      "rate": -6.452268,
       "dividend": 381010
     },
     "accounts": [
@@ -96,8 +96,8 @@
         "key": "isa",
         "label": "ISA",
         "principal": 7000000,
-        "valuation": 7024968,
-        "rate": 0.3566857142857143,
+        "valuation": 7027295,
+        "rate": 0.3899285714285714,
         "dividend": 112830,
         "rows": [
           {
@@ -121,14 +121,14 @@
         ],
         "ok": true,
         "error": null,
-        "orderable_cash": 54248
+        "orderable_cash": 56577
       },
       {
         "key": "pension",
         "label": "PEN",
         "principal": 18000000,
-        "valuation": 16354461,
-        "rate": -9.141883333333334,
+        "valuation": 16359638,
+        "rate": -9.113122222222222,
         "dividend": 268180,
         "rows": [
           {
@@ -152,9 +152,9 @@
         ],
         "ok": true,
         "error": null,
-        "orderable_cash": 74681
+        "orderable_cash": 79858
       }
     ]
   },
-  "updated_at": "2026-12-04T15:35:05.573378"
+  "updated_at": "2026-12-07T08:00:24.440516"
 }
