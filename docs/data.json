@@ -121,7 +121,7 @@
         ],
         "ok": true,
         "error": null,
-        "orderable_cash": 5505
+        "orderable_cash": 5504
       },
       {
         "key": "pension",
@@ -156,5 +156,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-08T15:35:04.803536"
+  "updated_at": "2026-12-09T08:00:17.720396"
 }
