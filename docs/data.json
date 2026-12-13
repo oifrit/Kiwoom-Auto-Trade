@@ -5,18 +5,18 @@
       "key": "isa",
       "label": "ISA",
       "principal": 80000000,
-      "valuation": 54118374,
-      "rate": -32.3520325,
-      "dividend": 711054,
+      "valuation": 53790434,
+      "rate": -32.7619575,
+      "dividend": 675993,
       "rows": [
         {
           "stk_cd": "480040",
           "name": "에미반",
           "qty": 1131,
-          "per_share": 324,
-          "confirmed": false,
-          "total": 366444,
-          "prft_rt": -48.2
+          "per_share": 293,
+          "confirmed": true,
+          "total": 331383,
+          "prft_rt": -49.82
         },
         {
           "stk_cd": "486290",
@@ -80,9 +80,9 @@
   ],
   "my": {
     "principal": 108000000,
-    "valuation": 80576908,
-    "rate": -25.39175185185185,
-    "dividend": 1157364
+    "valuation": 80248968,
+    "rate": -25.695400000000003,
+    "dividend": 1122303
   },
   "wife": {
     "my": {
@@ -156,5 +156,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-11T15:35:05.351103"
+  "updated_at": "2026-12-14T08:00:18.107160"
 }
