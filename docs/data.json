@@ -5,9 +5,9 @@
       "key": "isa",
       "label": "ISA",
       "principal": 80000000,
-      "valuation": 53790434,
-      "rate": -32.7619575,
-      "dividend": 675993,
+      "valuation": 54841759,
+      "rate": -31.44780125,
+      "dividend": 676173,
       "rows": [
         {
           "stk_cd": "480040",
@@ -16,7 +16,7 @@
           "per_share": 293,
           "confirmed": true,
           "total": 331383,
-          "prft_rt": -49.82
+          "prft_rt": -47.28
         },
         {
           "stk_cd": "486290",
@@ -25,16 +25,16 @@
           "per_share": 110,
           "confirmed": false,
           "total": 258280,
-          "prft_rt": -27.89
+          "prft_rt": -26.36
         },
         {
           "stk_cd": "458730",
           "name": "타미당",
-          "qty": 129,
+          "qty": 135,
           "per_share": 30,
           "confirmed": false,
-          "total": 3870,
-          "prft_rt": -0.33
+          "total": 4050,
+          "prft_rt": -1.27
         },
         {
           "stk_cd": "494300",
@@ -43,17 +43,17 @@
           "per_share": 140,
           "confirmed": false,
           "total": 82460,
-          "prft_rt": -18.17
+          "prft_rt": -16.29
         }
       ],
-      "orderable_cash": 13401909
+      "orderable_cash": 13685089
     },
     {
       "key": "pen",
       "label": "PEN",
       "principal": 28000000,
-      "valuation": 26458534,
-      "rate": -5.505235714285715,
+      "valuation": 26934864,
+      "rate": -3.8040571428571432,
       "dividend": 446310,
       "rows": [
         {
@@ -63,7 +63,7 @@
           "per_share": 30,
           "confirmed": false,
           "total": 8250,
-          "prft_rt": 1.94
+          "prft_rt": 0.93
         },
         {
           "stk_cd": "494300",
@@ -72,7 +72,7 @@
           "per_share": 140,
           "confirmed": false,
           "total": 438060,
-          "prft_rt": -16.74
+          "prft_rt": -14.83
         }
       ],
       "orderable_cash": 3264
@@ -80,15 +80,15 @@
   ],
   "my": {
     "principal": 108000000,
-    "valuation": 80248968,
-    "rate": -25.695400000000003,
-    "dividend": 1122303
+    "valuation": 81776623,
+    "rate": -24.280904629629628,
+    "dividend": 1122483
   },
   "wife": {
     "my": {
       "principal": 25000000,
-      "valuation": 22855570,
-      "rate": -8.57772,
+      "valuation": 23261810,
+      "rate": -6.95276,
       "dividend": 382640
     },
     "accounts": [
@@ -96,8 +96,8 @@
         "key": "isa",
         "label": "ISA",
         "principal": 7000000,
-        "valuation": 6868024,
-        "rate": -1.8853714285714287,
+        "valuation": 6987434,
+        "rate": -0.1795142857142857,
         "dividend": 113560,
         "rows": [
           {
@@ -107,7 +107,7 @@
             "per_share": 30,
             "confirmed": false,
             "total": 2400,
-            "prft_rt": 0.10686338722465383
+            "prft_rt": -0.8928263642317913
           },
           {
             "stk_cd": "494300",
@@ -116,7 +116,7 @@
             "per_share": 140,
             "confirmed": false,
             "total": 111160,
-            "prft_rt": -18.991794895528578
+            "prft_rt": -17.13018572530047
           }
         ],
         "ok": true,
@@ -127,8 +127,8 @@
         "key": "pension",
         "label": "PEN",
         "principal": 18000000,
-        "valuation": 15987546,
-        "rate": -11.1803,
+        "valuation": 16274376,
+        "rate": -9.5868,
         "dividend": 269080,
         "rows": [
           {
@@ -138,7 +138,7 @@
             "per_share": 30,
             "confirmed": false,
             "total": 5040,
-            "prft_rt": 2.4356690594190322
+            "prft_rt": 1.4127233284537688
           },
           {
             "stk_cd": "494300",
@@ -147,7 +147,7 @@
             "per_share": 140,
             "confirmed": false,
             "total": 264040,
-            "prft_rt": -16.19884888031041
+            "prft_rt": -14.273056410289698
           }
         ],
         "ok": true,
@@ -156,5 +156,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-14T08:00:18.107160"
+  "updated_at": "2026-12-14T15:35:04.851068"
 }
