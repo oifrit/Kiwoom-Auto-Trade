@@ -5,9 +5,9 @@
       "key": "isa",
       "label": "ISA",
       "principal": 80000000,
-      "valuation": 54841759,
-      "rate": -31.44780125,
-      "dividend": 676173,
+      "valuation": 54988329,
+      "rate": -31.26458875,
+      "dividend": 677713,
       "rows": [
         {
           "stk_cd": "480040",
@@ -25,7 +25,7 @@
           "per_share": 110,
           "confirmed": false,
           "total": 258280,
-          "prft_rt": -26.36
+          "prft_rt": -25.76
         },
         {
           "stk_cd": "458730",
@@ -34,26 +34,26 @@
           "per_share": 30,
           "confirmed": false,
           "total": 4050,
-          "prft_rt": -1.27
+          "prft_rt": -0.75
         },
         {
           "stk_cd": "494300",
           "name": "코미닥",
-          "qty": 589,
+          "qty": 600,
           "per_share": 140,
           "confirmed": false,
-          "total": 82460,
-          "prft_rt": -16.29
+          "total": 84000,
+          "prft_rt": -15.46
         }
       ],
-      "orderable_cash": 13685089
+      "orderable_cash": 12859919
     },
     {
       "key": "pen",
       "label": "PEN",
       "principal": 28000000,
-      "valuation": 26934864,
-      "rate": -3.8040571428571432,
+      "valuation": 27111909,
+      "rate": -3.1717535714285714,
       "dividend": 446310,
       "rows": [
         {
@@ -63,7 +63,7 @@
           "per_share": 30,
           "confirmed": false,
           "total": 8250,
-          "prft_rt": 0.93
+          "prft_rt": 1.45
         },
         {
           "stk_cd": "494300",
@@ -72,7 +72,7 @@
           "per_share": 140,
           "confirmed": false,
           "total": 438060,
-          "prft_rt": -14.83
+          "prft_rt": -14.25
         }
       ],
       "orderable_cash": 3264
@@ -80,15 +80,15 @@
   ],
   "my": {
     "principal": 108000000,
-    "valuation": 81776623,
-    "rate": -24.280904629629628,
-    "dividend": 1122483
+    "valuation": 82100238,
+    "rate": -23.98126111111111,
+    "dividend": 1124023
   },
   "wife": {
     "my": {
       "principal": 25000000,
-      "valuation": 23261810,
-      "rate": -6.95276,
+      "valuation": 23414410,
+      "rate": -6.342359999999999,
       "dividend": 382640
     },
     "accounts": [
@@ -96,8 +96,8 @@
         "key": "isa",
         "label": "ISA",
         "principal": 7000000,
-        "valuation": 6987434,
-        "rate": -0.1795142857142857,
+        "valuation": 7033134,
+        "rate": 0.4733428571428572,
         "dividend": 113560,
         "rows": [
           {
@@ -107,7 +107,7 @@
             "per_share": 30,
             "confirmed": false,
             "total": 2400,
-            "prft_rt": -0.8928263642317913
+            "prft_rt": -0.37574545830604267
           },
           {
             "stk_cd": "494300",
@@ -116,7 +116,7 @@
             "per_share": 140,
             "confirmed": false,
             "total": 111160,
-            "prft_rt": -17.13018572530047
+            "prft_rt": -16.566061734322258
           }
         ],
         "ok": true,
@@ -127,8 +127,8 @@
         "key": "pension",
         "label": "PEN",
         "principal": 18000000,
-        "valuation": 16274376,
-        "rate": -9.5868,
+        "valuation": 16381276,
+        "rate": -8.99291111111111,
         "dividend": 269080,
         "rows": [
           {
@@ -138,7 +138,7 @@
             "per_share": 30,
             "confirmed": false,
             "total": 5040,
-            "prft_rt": 1.4127233284537688
+            "prft_rt": 1.9418331892978813
           },
           {
             "stk_cd": "494300",
@@ -147,7 +147,7 @@
             "per_share": 140,
             "confirmed": false,
             "total": 264040,
-            "prft_rt": -14.273056410289698
+            "prft_rt": -13.689482934525843
           }
         ],
         "ok": true,
@@ -156,5 +156,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-15T08:00:15.854930"
+  "updated_at": "2026-12-15T15:35:05.165246"
 }
