@@ -5,18 +5,18 @@
       "key": "isa",
       "label": "ISA",
       "principal": 80000000,
-      "valuation": 56792427,
-      "rate": -29.00946625,
-      "dividend": 677853,
+      "valuation": 57017352,
+      "rate": -28.72831,
+      "dividend": 678566,
       "rows": [
         {
           "stk_cd": "480040",
           "name": "에미반",
-          "qty": 1131,
+          "qty": 1132,
           "per_share": 293,
           "confirmed": true,
-          "total": 331383,
-          "prft_rt": -43.56
+          "total": 331676,
+          "prft_rt": -43.68
         },
         {
           "stk_cd": "486290",
@@ -25,7 +25,7 @@
           "per_share": 110,
           "confirmed": false,
           "total": 258390,
-          "prft_rt": -24.47
+          "prft_rt": -23.37
         },
         {
           "stk_cd": "458730",
@@ -34,26 +34,26 @@
           "per_share": 30,
           "confirmed": false,
           "total": 4080,
-          "prft_rt": -2.42
+          "prft_rt": -1.04
         },
         {
           "stk_cd": "494300",
           "name": "코미닥",
-          "qty": 600,
+          "qty": 603,
           "per_share": 140,
           "confirmed": false,
-          "total": 84000,
-          "prft_rt": -13.74
+          "total": 84420,
+          "prft_rt": -14.31
         }
       ],
-      "orderable_cash": 12816647
+      "orderable_cash": 12771732
     },
     {
       "key": "pen",
       "label": "PEN",
       "principal": 28000000,
-      "valuation": 27513824,
-      "rate": -1.7363428571428572,
+      "valuation": 27396749,
+      "rate": -2.154467857142857,
       "dividend": 446310,
       "rows": [
         {
@@ -63,7 +63,7 @@
           "per_share": 30,
           "confirmed": false,
           "total": 8250,
-          "prft_rt": -0.27
+          "prft_rt": 1.14
         },
         {
           "stk_cd": "494300",
@@ -72,7 +72,7 @@
           "per_share": 140,
           "confirmed": false,
           "total": 438060,
-          "prft_rt": -12.51
+          "prft_rt": -13.15
         }
       ],
       "orderable_cash": 3264
@@ -80,15 +80,15 @@
   ],
   "my": {
     "principal": 108000000,
-    "valuation": 84306251,
-    "rate": -21.93865648148148,
-    "dividend": 1124163
+    "valuation": 84414101,
+    "rate": -21.83879537037037,
+    "dividend": 1124876
   },
   "wife": {
     "my": {
       "principal": 25000000,
-      "valuation": 23755650,
-      "rate": -4.9774,
+      "valuation": 23657850,
+      "rate": -5.3686,
       "dividend": 382640
     },
     "accounts": [
@@ -96,8 +96,8 @@
         "key": "isa",
         "label": "ISA",
         "principal": 7000000,
-        "valuation": 7132634,
-        "rate": 1.8947714285714286,
+        "valuation": 7104964,
+        "rate": 1.4994857142857143,
         "dividend": 113560,
         "rows": [
           {
@@ -107,7 +107,7 @@
             "per_share": 30,
             "confirmed": false,
             "total": 2400,
-            "prft_rt": -2.064876417663486
+            "prft_rt": -0.6859940018614896
           },
           {
             "stk_cd": "494300",
@@ -116,7 +116,7 @@
             "per_share": 140,
             "confirmed": false,
             "total": 111160,
-            "prft_rt": -14.87368976138762
+            "prft_rt": -15.494226151463653
           }
         ],
         "ok": true,
@@ -127,8 +127,8 @@
         "key": "pension",
         "label": "PEN",
         "principal": 18000000,
-        "valuation": 16623016,
-        "rate": -7.649911111111112,
+        "valuation": 16552886,
+        "rate": -8.039522222222223,
         "dividend": 269080,
         "rows": [
           {
@@ -138,7 +138,7 @@
             "per_share": 30,
             "confirmed": false,
             "total": 5040,
-            "prft_rt": 0.2134076438737864
+            "prft_rt": 1.624367272791405
           },
           {
             "stk_cd": "494300",
@@ -147,7 +147,7 @@
             "per_share": 140,
             "confirmed": false,
             "total": 264040,
-            "prft_rt": -11.93876250723428
+            "prft_rt": -12.58069333057451
           }
         ],
         "ok": true,
@@ -156,5 +156,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-18T08:00:31.042922"
+  "updated_at": "2026-12-18T15:35:09.651672"
 }
