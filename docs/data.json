@@ -5,55 +5,55 @@
       "key": "isa",
       "label": "ISA",
       "principal": 80000000,
-      "valuation": 57260142,
-      "rate": -28.4248225,
-      "dividend": 680772,
+      "valuation": 56723837,
+      "rate": -29.09520375,
+      "dividend": 686775,
       "rows": [
         {
           "stk_cd": "480040",
           "name": "에미반",
-          "qty": 1134,
+          "qty": 1135,
           "per_share": 293,
           "confirmed": true,
-          "total": 332262,
-          "prft_rt": -44.87
+          "total": 332555,
+          "prft_rt": -46.07
         },
         {
           "stk_cd": "486290",
           "name": "타미닥",
-          "qty": 2351,
+          "qty": 2352,
           "per_share": 110,
           "confirmed": false,
-          "total": 258610,
-          "prft_rt": -21.61
+          "total": 258720,
+          "prft_rt": -21.85
         },
         {
           "stk_cd": "458730",
           "name": "타미당",
-          "qty": 136,
+          "qty": 150,
           "per_share": 30,
           "confirmed": false,
-          "total": 4080,
-          "prft_rt": 1.05
+          "total": 4500,
+          "prft_rt": 1.63
         },
         {
           "stk_cd": "494300",
           "name": "코미닥",
-          "qty": 613,
+          "qty": 650,
           "per_share": 140,
           "confirmed": false,
-          "total": 85820,
-          "prft_rt": -13.03
+          "total": 91000,
+          "prft_rt": -12.49
         }
       ],
-      "orderable_cash": 11222682
+      "orderable_cash": 10704277
     },
     {
       "key": "pen",
       "label": "PEN",
       "principal": 28000000,
-      "valuation": 27777819,
-      "rate": -0.7935035714285714,
+      "valuation": 27776779,
+      "rate": -0.7972178571428571,
       "dividend": 446310,
       "rows": [
         {
@@ -63,7 +63,7 @@
           "per_share": 30,
           "confirmed": false,
           "total": 8250,
-          "prft_rt": 3.28
+          "prft_rt": 4.05
         },
         {
           "stk_cd": "494300",
@@ -72,7 +72,7 @@
           "per_share": 140,
           "confirmed": false,
           "total": 438060,
-          "prft_rt": -12.05
+          "prft_rt": -12.16
         }
       ],
       "orderable_cash": 3264
@@ -80,25 +80,25 @@
   ],
   "my": {
     "principal": 108000000,
-    "valuation": 85037961,
-    "rate": -21.26114722222222,
-    "dividend": 1127082
+    "valuation": 84500616,
+    "rate": -21.758688888888887,
+    "dividend": 1133085
   },
   "wife": {
     "my": {
       "principal": 25000000,
-      "valuation": 23988090,
-      "rate": -4.04764,
-      "dividend": 382640
+      "valuation": 24039722,
+      "rate": -3.841112,
+      "dividend": 383200
     },
     "accounts": [
       {
         "key": "isa",
         "label": "ISA",
         "principal": 7000000,
-        "valuation": 7204794,
-        "rate": 2.9256285714285712,
-        "dividend": 113560,
+        "valuation": 7256806,
+        "rate": 3.668657142857143,
+        "dividend": 114120,
         "rows": [
           {
             "stk_cd": "458730",
@@ -107,28 +107,28 @@
             "per_share": 30,
             "confirmed": false,
             "total": 2400,
-            "prft_rt": 1.416801682236546
+            "prft_rt": 2.1751870109276483
           },
           {
             "stk_cd": "494300",
             "name": "코미닥",
-            "qty": 794,
+            "qty": 798,
             "per_share": 140,
             "confirmed": false,
-            "total": 111160,
-            "prft_rt": -14.422390568605048
+            "total": 111720,
+            "prft_rt": -14.472902254856724
           }
         ],
         "ok": true,
         "error": null,
-        "orderable_cash": 5504
+        "orderable_cash": 26356
       },
       {
         "key": "pension",
         "label": "PEN",
         "principal": 18000000,
-        "valuation": 16783296,
-        "rate": -6.7594666666666665,
+        "valuation": 16782916,
+        "rate": -6.761577777777777,
         "dividend": 269080,
         "rows": [
           {
@@ -138,7 +138,7 @@
             "per_share": 30,
             "confirmed": false,
             "total": 5040,
-            "prft_rt": 3.776080706890772
+            "prft_rt": 4.55210850279546
           },
           {
             "stk_cd": "494300",
@@ -147,7 +147,7 @@
             "per_share": 140,
             "confirmed": false,
             "total": 264040,
-            "prft_rt": -11.47190372662319
+            "prft_rt": -11.588618421775966
           }
         ],
         "ok": true,
@@ -156,5 +156,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-28T08:00:23.200478"
+  "updated_at": "2026-12-28T15:35:11.784140"
 }
