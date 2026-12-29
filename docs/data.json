@@ -5,9 +5,9 @@
       "key": "isa",
       "label": "ISA",
       "principal": 80000000,
-      "valuation": 56370157,
-      "rate": -29.53730375,
-      "dividend": 687585,
+      "valuation": 56923617,
+      "rate": -28.845478749999998,
+      "dividend": 687620,
       "rows": [
         {
           "stk_cd": "480040",
@@ -16,7 +16,7 @@
           "per_share": 293,
           "confirmed": true,
           "total": 332555,
-          "prft_rt": -46.07
+          "prft_rt": -44.45
         },
         {
           "stk_cd": "486290",
@@ -25,16 +25,16 @@
           "per_share": 115,
           "confirmed": true,
           "total": 270480,
-          "prft_rt": -22.83
+          "prft_rt": -22.62
         },
         {
           "stk_cd": "458730",
           "name": "타미당",
-          "qty": 150,
+          "qty": 151,
           "per_share": 35,
           "confirmed": true,
-          "total": 5250,
-          "prft_rt": 1.39
+          "total": 5285,
+          "prft_rt": 1.25
         },
         {
           "stk_cd": "494300",
@@ -43,17 +43,17 @@
           "per_share": 122,
           "confirmed": true,
           "total": 79300,
-          "prft_rt": -13.88
+          "prft_rt": -13.94
         }
       ],
-      "orderable_cash": 10704347
+      "orderable_cash": 10689512
     },
     {
       "key": "pen",
       "label": "PEN",
       "principal": 28000000,
-      "valuation": 27391744,
-      "rate": -2.172342857142857,
+      "valuation": 27370599,
+      "rate": -2.2478607142857143,
       "dividend": 391363,
       "rows": [
         {
@@ -63,7 +63,7 @@
           "per_share": 35,
           "confirmed": true,
           "total": 9625,
-          "prft_rt": 3.8
+          "prft_rt": 3.66
         },
         {
           "stk_cd": "494300",
@@ -72,7 +72,7 @@
           "per_share": 122,
           "confirmed": true,
           "total": 381738,
-          "prft_rt": -13.55
+          "prft_rt": -13.61
         }
       ],
       "orderable_cash": 3264
@@ -80,15 +80,15 @@
   ],
   "my": {
     "principal": 108000000,
-    "valuation": 83761901,
-    "rate": -22.44268425925926,
-    "dividend": 1078948
+    "valuation": 84294216,
+    "rate": -21.9498,
+    "dividend": 1078983
   },
   "wife": {
     "my": {
       "principal": 25000000,
-      "valuation": 23708962,
-      "rate": -5.1641520000000005,
+      "valuation": 23690582,
+      "rate": -5.237672,
       "dividend": 336128
     },
     "accounts": [
@@ -96,8 +96,8 @@
         "key": "isa",
         "label": "ISA",
         "principal": 7000000,
-        "valuation": 7158246,
-        "rate": 2.2606571428571427,
+        "valuation": 7152656,
+        "rate": 2.1808,
         "dividend": 100156,
         "rows": [
           {
@@ -107,7 +107,7 @@
             "per_share": 35,
             "confirmed": true,
             "total": 2800,
-            "prft_rt": 1.9338825881622945
+            "prft_rt": 1.795994346582086
           },
           {
             "stk_cd": "494300",
@@ -116,19 +116,19 @@
             "per_share": 122,
             "confirmed": true,
             "total": 97356,
-            "prft_rt": -15.827786971611468
+            "prft_rt": -15.884240501476254
           }
         ],
         "ok": true,
         "error": null,
-        "orderable_cash": 26357
+        "orderable_cash": 26356
       },
       {
         "key": "pension",
         "label": "PEN",
         "principal": 18000000,
-        "valuation": 16550716,
-        "rate": -8.051577777777778,
+        "valuation": 16537926,
+        "rate": -8.122633333333333,
         "dividend": 235972,
         "rows": [
           {
@@ -138,7 +138,7 @@
             "per_share": 35,
             "confirmed": true,
             "total": 5880,
-            "prft_rt": 4.3051905677348845
+            "prft_rt": 4.164094604843127
           },
           {
             "stk_cd": "494300",
@@ -147,7 +147,7 @@
             "per_share": 122,
             "confirmed": true,
             "total": 230092,
-            "prft_rt": -12.989194763609213
+            "prft_rt": -13.0475521111856
           }
         ],
         "ok": true,
@@ -156,5 +156,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-29T08:00:23.234185"
+  "updated_at": "2026-12-29T15:35:08.662041"
 }
