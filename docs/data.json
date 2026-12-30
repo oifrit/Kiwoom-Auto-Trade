@@ -87,8 +87,8 @@
   "wife": {
     "my": {
       "principal": 25000000,
-      "valuation": 23671402,
-      "rate": -5.314392,
+      "valuation": 33720569,
+      "rate": 34.882276000000005,
       "dividend": 336494
     },
     "accounts": [
@@ -96,8 +96,8 @@
         "key": "isa",
         "label": "ISA",
         "principal": 7000000,
-        "valuation": 7147486,
-        "rate": 2.1069428571428572,
+        "valuation": 17196653,
+        "rate": 145.66647142857144,
         "dividend": 100522,
         "rows": [
           {
@@ -121,7 +121,7 @@
         ],
         "ok": true,
         "error": null,
-        "orderable_cash": 4051
+        "orderable_cash": 10053218
       },
       {
         "key": "pension",
@@ -156,5 +156,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-30T15:35:07.454886"
+  "updated_at": "2026-12-31T08:00:28.333730"
 }
