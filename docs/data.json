@@ -1,5 +1,5 @@
 {
-  "this_month": "2026-12",
+  "this_month": "2027-01",
   "accounts": [
     {
       "key": "isa",
@@ -14,7 +14,7 @@
           "name": "에미반",
           "qty": 1136,
           "per_share": 293,
-          "confirmed": true,
+          "confirmed": false,
           "total": 332848,
           "prft_rt": -44.79
         },
@@ -23,7 +23,7 @@
           "name": "타미닥",
           "qty": 2353,
           "per_share": 115,
-          "confirmed": true,
+          "confirmed": false,
           "total": 270595,
           "prft_rt": -22.66
         },
@@ -32,7 +32,7 @@
           "name": "타미당",
           "qty": 151,
           "per_share": 35,
-          "confirmed": true,
+          "confirmed": false,
           "total": 5285,
           "prft_rt": 1.83
         },
@@ -41,7 +41,7 @@
           "name": "코미닥",
           "qty": 653,
           "per_share": 122,
-          "confirmed": true,
+          "confirmed": false,
           "total": 79666,
           "prft_rt": -14.05
         }
@@ -61,7 +61,7 @@
           "name": "타미당",
           "qty": 275,
           "per_share": 35,
-          "confirmed": true,
+          "confirmed": false,
           "total": 9625,
           "prft_rt": 4.26
         },
@@ -70,7 +70,7 @@
           "name": "코미닥",
           "qty": 3129,
           "per_share": 122,
-          "confirmed": true,
+          "confirmed": false,
           "total": 381738,
           "prft_rt": -13.79
         }
@@ -105,7 +105,7 @@
             "name": "타미당",
             "qty": 80,
             "per_share": 35,
-            "confirmed": true,
+            "confirmed": false,
             "total": 2800,
             "prft_rt": 2.382019373297939
           },
@@ -114,7 +114,7 @@
             "name": "코미닥",
             "qty": 801,
             "per_share": 122,
-            "confirmed": true,
+            "confirmed": false,
             "total": 97722,
             "prft_rt": -16.00309772893277
           }
@@ -136,7 +136,7 @@
             "name": "타미당",
             "qty": 168,
             "per_share": 35,
-            "confirmed": true,
+            "confirmed": false,
             "total": 5880,
             "prft_rt": 4.763752447133096
           },
@@ -145,7 +145,7 @@
             "name": "코미닥",
             "qty": 1886,
             "per_share": 122,
-            "confirmed": true,
+            "confirmed": false,
             "total": 230092,
             "prft_rt": -13.222624153914753
           }
@@ -156,5 +156,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-31T16:15:00.255802"
+  "updated_at": "2027-01-01T15:35:09.152686"
 }
